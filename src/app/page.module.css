@@ -41,13 +41,44 @@
   font-weight: 500;
   text-decoration: none;
   transition: color 0.2s;
-}
+  white-space: nowrap;
+  }
 .headerPhone:hover, .headerEmail:hover {
   color: #10b981;
 }
-.headerPhone svg, .headerEmail svg {
+  .headerPhone svg, .headerEmail svg {
   flex-shrink: 0;
-}
+  }
+  .headerYoutube {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #FF0000;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+  }
+  .headerYoutube:hover {
+  background: #CC0000;
+  transform: translateY(-1px);
+  }
+  .headerYoutube:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+  }
+  .headerYoutube svg {
+  flex-shrink: 0;
+  }
+  @media (max-width: 768px) {
+  .headerYoutube {
+  font-size: 12px;
+  padding: 6px 10px;
+  }
+  }
 @media (max-width: 768px) {
   .headerContact {
     flex-direction: column;
